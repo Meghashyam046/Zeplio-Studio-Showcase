@@ -29,7 +29,7 @@ export const Navbar = () => (
         ))}
       </ul>
       <a href="#contact" className="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow hover:scale-105 transition-smooth">
-        Hire Me
+        Wok With Me
       </a>
     </nav>
   </motion.header>
