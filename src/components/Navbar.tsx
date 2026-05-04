@@ -28,9 +28,14 @@ export const Navbar = () => (
           </li>
         ))}
       </ul>
-      <a href="#contact" className="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow hover:scale-105 transition-smooth">
-        Wok With Me
-      </a>
+      <a 
+  href="https://wa.me/917993148967?text=Hi%20welcome%20to%20Zeplio%20Studio" 
+  target="_blank" 
+  rel="noopener noreferrer"
+  className="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow hover:scale-105 transition-smooth"
+>
+  Work With Me
+</a>
     </nav>
   </motion.header>
 );
